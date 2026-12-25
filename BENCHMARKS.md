@@ -2,7 +2,7 @@
 
 We tested three questions. Can an editor place an existing sound at a known time? Can it recognize the exact layer used in a mix? Does the soundtrack improve when a creator simply asks for sound? Each question needs a different test.
 
-[Listen to four comparisons](examples/index.html) · [Replay the contact edits](evidence/REPLAY.md) · [Recount the scores](evidence/score.py)
+[Note accuracy](evidence/notation/README.md) · [Watch finished films](examples/index.html) · [Replay the contact edits](evidence/REPLAY.md) · [Recount the scores](evidence/score.py)
 
 ## 1. Can you keep the recording and fix its timing?
 
@@ -22,7 +22,7 @@ The [published detector](https://github.com/cdcd09/v2a-onset-audit/tree/0506380d
 
 **What went wrong?** The primary detector missed the same dirt tap at 7.989979 seconds on all three takes. About 10 ms remained before the cut. The second detector found those taps, but it also flagged 17 extra attacks in the skill edits. Fourteen came from one cloth take. Reusing the attack repeated part of the tail. Solo the decay before repeating a contact.
 
-This was a retrospective editing study with supplied marks. The gain over the raw recording measures the value of editing. Independent editing reached the same primary score. [Listen to Ceramic](examples/Ceramic-supplied-timing.mp4) or inspect all [targets and detected times](evidence/timing.json).
+This was a retrospective editing study with supplied marks. The gain over the raw recording measures the value of editing. Independent editing reached the same primary score. Inspect all [targets and detected times](evidence/timing.json).
 
 ## 2. Can the editor recognize the exact layer?
 
@@ -54,8 +54,8 @@ Blind GPT-6.3 Astra sessions judged the level-matched pairs. **Taste** asks whic
 
 The first three studies used three blind passes per pair. Later studies used four passes per question in fresh contexts with all combinations of A/B labels and presentation order. The workflow evolved between studies. Keep the results separate. The listening copies used mono audio, which can hide spatial detail. The downloadable video examples use stereo.
 
-- **Distant lightning.** In the [first pair](examples/Distant-lightning.mp4), three of four taste judgments preferred the sharper standard edit. All four fit judgments favored the more distant thunder with the skill. We selected the storm after scoring because the picture-fit contrast was strongest. Across the three movement films, eight of nine pairs were playable. Both sides of one domino pair failed to download audio. The 32 picture-fit judgments went 20–12 for the skill and taste went 15–17.
-- **Cloth.** In the [first pair](examples/Cloth-counterexample.mp4), repeated scratches drew attention. In another, a broad swish covered a knock. Standard Codex won two of three pairs on each question. Five human-labeled contacts were hidden from both editors. Mean event F1 across edits was 57.5% for standard and 38.3% with the skill. Some later visible movements lacked a hit label, so an unmatched attack can have a visual reason.
+- **Distant lightning.** In the first pair for the [storm film](examples/Distant-lightning.mp4), three of four taste judgments preferred the sharper standard edit. All four fit judgments favored the more distant thunder with the skill. We selected the storm after scoring because the picture-fit contrast was strongest. Across the three movement films, eight of nine pairs were playable. Both sides of one domino pair failed to download audio. The 32 picture-fit judgments went 20–12 for the skill and taste went 15–17.
+- **Cloth.** In the first pair, repeated scratches drew attention. In another, a broad swish covered a knock. Standard Codex won two of three pairs on each question. Five human-labeled contacts were hidden from both editors. Mean event F1 across edits was 57.5% for standard and 38.3% with the skill. Some later visible movements lacked a hit label, so an unmatched attack can have a visual reason.
 
 [Latest 12-film candidate trial](evidence/CANDIDATE.md) · [Six-page research note](evidence/research-note.pdf) · [All pair counts](evidence/listening.csv)
 

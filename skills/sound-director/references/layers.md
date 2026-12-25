@@ -29,7 +29,9 @@ python3 -m venv "$envdir"
 
 Listen to the target alone and in context. Check cymbals, breath, bass attacks and the end of each line. Leakage and missing harmonics are common. If a small level change suffices, blend with the original. Identify estimates as such.
 
-**Need notes from an existing performance?** Use a clear pitched part, preferably isolated. [Basic Pitch](https://github.com/spotify/basic-pitch) estimates note events with performed timing. This optional setup uses [uv](https://docs.astral.sh/uv/) and Python 3.11 on Apple silicon. It overrides Basic Pitch 0.4.0’s resampy cap with 0.4.3 so the import works with current setuptools. Keep this environment isolated.
+**Need a printable score?** Use the [notation guide](notation.md).
+
+**Need only MIDI from an existing performance?** Use a clear pitched part, preferably isolated. [Basic Pitch](https://github.com/spotify/basic-pitch) estimates note events with performed timing. This optional setup uses [uv](https://docs.astral.sh/uv/) and Python 3.11 on Apple silicon. It overrides Basic Pitch 0.4.0’s resampy cap with 0.4.3 so the import works with current setuptools. Keep this environment isolated.
 
 ```sh
 envdir="$HOME/.cache/sound-director/notes"

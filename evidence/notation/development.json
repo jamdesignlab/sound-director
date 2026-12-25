@@ -1,0 +1,488 @@
+[
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.B3.stereo.aif",
+    "pitch": 59,
+    "sha256": "93ce10bde757c978f01ed2f64df3e8e3d3d208ba9aa47f3be1d5f712a5cbfda1",
+    "default": [
+      59,
+      59,
+      59,
+      59,
+      59,
+      59
+    ],
+    "held": [
+      59
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.D4.stereo.aif",
+    "pitch": 62,
+    "sha256": "7bef6d56e5563952ead5193625f8be168b3a8b234f9596ad6ae2010e16e74c90",
+    "default": [
+      62,
+      62
+    ],
+    "held": [
+      62
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.Gb4.stereo.aif",
+    "pitch": 66,
+    "sha256": "bf7d6397fe40f2e1afeb0ba77f7defe039e65d52ba163e24ece4d128e637c20b",
+    "default": [
+      66,
+      66,
+      66,
+      66,
+      90,
+      66
+    ],
+    "held": [
+      66
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.A4.stereo.aif",
+    "pitch": 69,
+    "sha256": "e19ccfc6657e14736c31987a3fdbf0abe87f192fbe2b9041be574e990d4e46b5",
+    "default": [
+      69,
+      69,
+      69,
+      69
+    ],
+    "held": [
+      69
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.C5.stereo.aif",
+    "pitch": 72,
+    "sha256": "117350c61ae5e385b85911dc1334f26f60441705314c250dd3a576bbc305c62f",
+    "default": [
+      72,
+      72,
+      72,
+      72,
+      72,
+      72
+    ],
+    "held": [
+      72
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.E5.stereo.aif",
+    "pitch": 76,
+    "sha256": "e114fae31406d7d9ec4a34e029899eb2827c0438899c619b03e75152a5aae295",
+    "default": [
+      64,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76,
+      76
+    ],
+    "held": [
+      76
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.G5.stereo.aif",
+    "pitch": 79,
+    "sha256": "ee7a80ab9b74fd3bafedc798eacd860e9a0cc7114ebb2512a65b6cc330da1219",
+    "default": [
+      79,
+      79,
+      79,
+      79,
+      79,
+      79
+    ],
+    "held": [
+      79
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.B5.stereo.aif",
+    "pitch": 83,
+    "sha256": "d14c5c93768ba1586e9aff421ac299bfa35e32f4e0067261b22dcf7ea61dcb5e",
+    "default": [
+      83,
+      83,
+      83,
+      83,
+      83,
+      83,
+      83,
+      83
+    ],
+    "held": [
+      83
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.D6.stereo.aif",
+    "pitch": 86,
+    "sha256": "c9c3bd334a0a76fb66f365cf7fd57ef5a5d1be5eab60b5cffae85ff318ad30c1",
+    "default": [
+      86,
+      86,
+      86,
+      86,
+      86
+    ],
+    "held": [
+      86
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.F6.stereo.aif",
+    "pitch": 89,
+    "sha256": "88972b9c448877ea6acc6cc50d71fb5639b1d5e17dccedadd13f511cc1258411",
+    "default": [
+      89,
+      90,
+      89,
+      89
+    ],
+    "held": [
+      90
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.A6.stereo.aif",
+    "pitch": 93,
+    "sha256": "55d46eb7bdcd8e5fdbdbea8816b0597a1116c99e24bd2756ae5984828fed8fe9",
+    "default": [
+      93,
+      93,
+      93
+    ],
+    "held": [
+      93
+    ]
+  },
+  {
+    "instrument": "Flute",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Woodwinds/Flute/Flute.vib.ff.Db7.stereo.aif",
+    "pitch": 97,
+    "sha256": "042e19e8eb64bc154793ddc883247940b85359e6f8c601185858411dbdd8e4fd",
+    "default": [],
+    "held": [
+      97
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulC.C2.stereo.aif",
+    "pitch": 36,
+    "sha256": "56798a31bfb79a784baba213e9cffd9ad1565b8bc7f3ce08b557a82f432d6725",
+    "default": [
+      48
+    ],
+    "held": [
+      36
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulC.A2.stereo.aif",
+    "pitch": 45,
+    "sha256": "8ea819c7c132622d686af1f512afd2a929e198dd1004730fd8efd4fc95f3318c",
+    "default": [
+      45,
+      45
+    ],
+    "held": [
+      45
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulC.F3.stereo.aif",
+    "pitch": 53,
+    "sha256": "f3b073d0c9fc1c7190a6befe5673544df7d0b88abb6e11e1b825f61ef18d1717",
+    "default": [
+      54
+    ],
+    "held": [
+      54
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulG.Ab2.stereo.aif",
+    "pitch": 44,
+    "sha256": "a719b28e96dd1b67c51bcaad5afc766b3156a05f98c9368a4a461ce25a40abfb",
+    "default": [
+      44,
+      44,
+      44
+    ],
+    "held": [
+      44
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulG.E3.stereo.aif",
+    "pitch": 52,
+    "sha256": "d4017b20e4837086e6ec7e7fc0fcf47fb923060ca53c06573e9f5b13f3f87d08",
+    "default": [
+      52,
+      52
+    ],
+    "held": [
+      52
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulG.Db4.stereo.aif",
+    "pitch": 61,
+    "sha256": "860f4eb26a02b51221df01a71eb92569f9394ef8c30d190c86eefb2c66258751",
+    "default": [
+      60,
+      60,
+      48
+    ],
+    "held": [
+      60
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulD.Ab3.stereo.aif",
+    "pitch": 56,
+    "sha256": "01c13c4ffeeeaa0b4a881eb69c5e23aa445838dc78aa6646aa9671e6e9a6f21b",
+    "default": [
+      56,
+      56
+    ],
+    "held": [
+      56
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulD.F4.stereo.aif",
+    "pitch": 65,
+    "sha256": "35933ca077e193c491850833a617fcf29eb38b439bd09c3558cb2f08730e7385",
+    "default": [],
+    "held": [
+      65
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulD.Db5.stereo.aif",
+    "pitch": 73,
+    "sha256": "882148a5dd7a654e892c3353d5891f8db1b3f84b2ae220e5e1b8efefbf058efa",
+    "default": [
+      74,
+      73
+    ],
+    "held": [
+      73
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulA.E4.stereo.aif",
+    "pitch": 64,
+    "sha256": "ad4e588d4968a1ceeb6fad60b92366af2e4b82778a973d9a0d4b28afadeadbd5",
+    "default": [
+      64
+    ],
+    "held": [
+      64
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulA.C5.stereo.aif",
+    "pitch": 72,
+    "sha256": "46c7f2fa1233e11b0af34f92881155adb4957c53e8e934f6714b189f64d0ab94",
+    "default": [],
+    "held": [
+      72
+    ]
+  },
+  {
+    "instrument": "Cello",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Cello/Cello.arco.ff.sulA.A5.stereo.aif",
+    "pitch": 81,
+    "sha256": "bea6a39ea3596df086766d4c21e01250650d6e7855491638a4141c070e25140c",
+    "default": [
+      81
+    ],
+    "held": [
+      81
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulG.G3.stereo.aif",
+    "pitch": 55,
+    "sha256": "57e40d4b85e9d9b57956a991e8a99eb769a6a1bbf160780819464e30e044186f",
+    "default": [
+      55,
+      67,
+      67
+    ],
+    "held": [
+      55
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulG.Eb4.stereo.aif",
+    "pitch": 63,
+    "sha256": "f22e20f8a50c5916ffc6496d51e54078baf185f10f98cd8bac6433d57609d825",
+    "default": [
+      63
+    ],
+    "held": [
+      63
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulG.B4.stereo.aif",
+    "pitch": 71,
+    "sha256": "eba2ddc8ac5a8ccf155ce918c950e3dc8240cb26b1090144d840bd639c585f13",
+    "default": [
+      71
+    ],
+    "held": [
+      71
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulD.G4.stereo.aif",
+    "pitch": 67,
+    "sha256": "6ddb0171f0e9e5bd7c69abaaf016ff4849d7e0f7d3f3d65bdcdbbc8634823b2f",
+    "default": [],
+    "held": [
+      67
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulD.Eb5.stereo.aif",
+    "pitch": 75,
+    "sha256": "fc2b33591cdbf50e8329c5da2d240857a538692eabfa3402ea68df270acd9303",
+    "default": [
+      75,
+      75
+    ],
+    "held": [
+      75
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulD.B5.stereo.aif",
+    "pitch": 83,
+    "sha256": "ded01578158fc574b94f48aa29f6c495075700eece0705436055d1142a6de971",
+    "default": [
+      83,
+      83
+    ],
+    "held": [
+      83
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulA.E5.stereo.aif",
+    "pitch": 76,
+    "sha256": "5a177363a4afe0fd225bf3f30a8a91cc02645fabf501a88953d30bed9c366cbe",
+    "default": [],
+    "held": [
+      76
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulA.Db6.stereo.aif",
+    "pitch": 85,
+    "sha256": "0683c17d5b462d9a00a67e97b7a5ea7b64f1278359859db600ad51f237f929dd",
+    "default": [
+      84,
+      85,
+      85,
+      85
+    ],
+    "held": [
+      85
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulE.E5.stereo.aif",
+    "pitch": 76,
+    "sha256": "8ab79362114dce87d756aeee428fc46a8f2358b7ce27927420f601a2b9341456",
+    "default": [
+      76,
+      76
+    ],
+    "held": [
+      76
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulE.C6.stereo.aif",
+    "pitch": 84,
+    "sha256": "28713c62a462b9c49cee4b12d9fdc84eb91336178fb1645b2bcb161709a33000",
+    "default": [
+      84,
+      84,
+      84
+    ],
+    "held": [
+      84
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulE.Ab6.stereo.aif",
+    "pitch": 92,
+    "sha256": "418d0b32b08bf179b65e7f727c2147bb6ffc4f6f229886625034308bf7e7f877",
+    "default": [],
+    "held": [
+      92
+    ]
+  },
+  {
+    "instrument": "Violin",
+    "url": "https://theremin.music.uiowa.edu/sound%20files/MIS%20Pitches%20-%202014/Strings/Violin/Violin.arco.ff.sulE.E7.stereo.aif",
+    "pitch": 100,
+    "sha256": "3c4f5a9050e223e0fa71876e4e1bb4ce64851a6558328c21d4a532f853b53225",
+    "default": [
+      100
+    ],
+    "held": [
+      100
+    ]
+  }
+]

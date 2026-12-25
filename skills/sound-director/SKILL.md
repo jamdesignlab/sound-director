@@ -1,6 +1,6 @@
 ---
 name: sound-director
-description: Use OpenAI Sound to score video, sync effects, build game loops, jam on instruments or revise a mix.
+description: Use OpenAI Sound to score video, sync effects, build game loops, jam on instruments or revise a mix. Turn performances into MIDI, MusicXML and printable sheet music.
 ---
 
 # Sound Director
@@ -11,4 +11,4 @@ Follow the installed Sound workflow for new recordings and recovery. For [music]
 
 [Finish a copy](references/finish.md). Listen through cuts and repeats. Return a playable result and keep the layers editable.
 
-[Examples](references/examples.md) · [Layers and transcription](references/layers.md)
+[Examples](references/examples.md) · [Layers](references/layers.md) · [MIDI and sheet music](references/notation.md)

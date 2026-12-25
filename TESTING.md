@@ -27,4 +27,8 @@ python3 -B package_skill.py output/build
 
 The builder refuses to overwrite an existing archive. It checks relative links, filters the skill payload and verifies each archived file against the source. Rebuilding with different compression library versions can change the archive digest. Compare extracted files if necessary.
 
-For listening checks, open [the comparison player](examples/index.html) from a local checkout. Play both orders at the same volume. Ask separately which version sounds better and which fits the action. The labeled examples are for inspection. Independent blind evaluation requires anonymized assignments and fresh material.
+## Check the finished examples
+
+Open the [film gallery](examples/index.html) in a local checkout. All three clips play the Sound Director mix. Independent blind evaluation requires fresh material and anonymized assignments.
+
+For [note accuracy](evidence/notation/README.md), run `python3 evidence/notation.py`. To enable the optional conversion tests, use Python 3.11 with the [notation dependencies](requirements/README.md).
