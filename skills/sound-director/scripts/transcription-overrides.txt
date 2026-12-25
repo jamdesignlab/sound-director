@@ -1,0 +1,2 @@
+# Basic Pitch 0.4.0 imports resampy at startup. Use importlib.resources with current setuptools.
+resampy==0.4.3

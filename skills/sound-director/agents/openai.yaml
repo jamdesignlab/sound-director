@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sound Director"
+  short_description: "Score scenes, time effects and finish game loops"
+  default_prompt: "Use $sound-director to score this clip, leave room for my voice and land the reveal."
